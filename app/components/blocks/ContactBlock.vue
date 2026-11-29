@@ -19,7 +19,7 @@
             </div>
         </div>
 
-        <transition name="fade" mode="out-in">
+        <!-- <transition name="fade" mode="out-in">
             <form
                 v-if="!success"
                 v-observe
@@ -68,7 +68,7 @@
                     @click="success = false"
                 />
             </div>
-        </transition>
+        </transition> -->
     </div>
 </template>
 
@@ -89,36 +89,36 @@ interface Form {
     email?: string
 }
 
-const config = useRuntimeConfig();
-const form = reactive<Form>({ name: '', phone: '' });
+// const config = useRuntimeConfig();
+// const form = reactive<Form>({ name: '', phone: '' });
 const showPreloader = ref<boolean>(false);
-const success = ref<boolean>(false);
+// const success = ref<boolean>(false);
 const phoneHref = computed<string>(() => contacts?.phone?.type + contacts?.phone?.value?.replace(/(\()|(\)|(-))/g, ''));
 const emailHref = computed<string>(() => contacts?.email?.type + contacts?.email?.value);
 const addressHref = computed<string>(() => contacts?.address?.href || '');
 
-const submit = async () => {
-    const formData = new FormData();
-    formData.append('name', form?.name);
-    formData.append('phone', form?.phone);
-    showPreloader.value = true;
-    try {
-        const res = await fetch(config.public.requestUrl, {
-            method: 'POST',
-            body: formData,
-            headers: { Accept: 'application/json' },
-        });
-        if (res.ok) {
-            success.value = true;
-        }
-        form.name = '';
-        form.phone = '';
-    } catch (e) {
-        console.error(e);
-    } finally {
-        showPreloader.value = false;
-    }
-};
+// const submit = async () => {
+//     const formData = new FormData();
+//     formData.append('name', form?.name);
+//     formData.append('phone', form?.phone);
+//     showPreloader.value = true;
+//     try {
+//         const res = await fetch(config.public.requestUrl, {
+//             method: 'POST',
+//             body: formData,
+//             headers: { Accept: 'application/json' },
+//         });
+//         if (res.ok) {
+//             success.value = true;
+//         }
+//         form.name = '';
+//         form.phone = '';
+//     } catch (e) {
+//         console.error(e);
+//     } finally {
+//         showPreloader.value = false;
+//     }
+// };
 </script>
 
 <style lang="scss" scoped>
