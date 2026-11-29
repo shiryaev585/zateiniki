@@ -18,7 +18,7 @@
                     {{ route.name }}
                 </nuxt-link>
             </nav>
-            <div class="actions">
+            <!-- <div class="actions">
                 <transition-group name="fade">
                     <button
                         v-if="!isMenuOpened"
@@ -42,7 +42,7 @@
                     <div class="line up"></div>
                     <div class="line down"></div>
                 </div>
-            </div>
+            </div> -->
         </div>
     </header>
 </template>
@@ -63,13 +63,13 @@ const checkScroll = (): void => {
     isScrolled.value = currentScroll;
 };
 
-const toggleMenu = (): void => {
-    if (headerStore.isMenuOpened) {
-        headerStore.toggleMenu(false);
-    } else {
-        headerStore.toggleMenu(true);
-    }
-};
+// const toggleMenu = (): void => {
+//     if (headerStore.isMenuOpened) {
+//         headerStore.toggleMenu(false);
+//     } else {
+//         headerStore.toggleMenu(true);
+//     }
+// };
 
 onMounted(() => {
     window.addEventListener('scroll', checkScroll);

@@ -19,7 +19,7 @@
         <about-advantages class="advantages-block block" />
         <about-info class="block" />
         <!-- <content-block :content="diplomas" class="block" /> -->
-        <contact-block title="А ещё нам можно написать :)" light-bg class="block left-offset" />
+        <!-- <contact-block title="А ещё нам можно написать :)" light-bg class="block left-offset" /> -->
         <!-- <photo-block :photos="charity" title="Благотворительность и волонтёрская деятельность" class="block" /> -->
     </div>
 </template>

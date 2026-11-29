@@ -8,13 +8,13 @@
             <span class="anim-left anim-inner author">Пьер де Ронсар</span>
         </div>
 
-        <ui-btn
+        <!-- <ui-btn
             v-observe
             label="Связаться с нами"
             class="btn anim-appear"
             is-light
             @click="globalStore.toggleModal(true)"
-        />
+        /> -->
             
         <swiper
             v-observe
@@ -103,7 +103,7 @@ import { Swiper, SwiperSlide } from 'swiper/vue';
 import SwiperInstance from 'swiper';
 import 'swiper/css';
 import { Controller } from 'swiper/modules';
-import { useGlobalStore } from '~/stores/global';
+// import { useGlobalStore } from '~/stores/global';
 
 interface Slide {
     src: string;
@@ -135,7 +135,7 @@ const slides: Slide[] = [
     }
 ];
 
-const globalStore = useGlobalStore();
+// const globalStore = useGlobalStore();
 
 const sliderProgress = ref<boolean>(false);
 const mainSlider = ref<SwiperInstance | null>(null);
